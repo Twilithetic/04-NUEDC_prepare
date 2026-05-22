@@ -1,0 +1,155 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "CCS Debug",
+            "type": "ccs-debug",
+            "request": "launch"
+        },
+        {
+            "name": "CCS Debug",
+            "type": "ccs-debug",
+            "request": "launch"
+        },
+        {
+            "name": "empty_sysconfig_64pm",
+            "type": "ccs-debug",
+            "request": "launch",
+            "projectInfo": {
+                "name": "empty_sysconfig_64pm",
+                "resourceId": "/empty_sysconfig_64pm"
+            }
+        },
+        {
+            "name": "F280049_Lib_Templete",
+            "type": "ccs-debug",
+            "request": "launch",
+            "projectInfo": {
+                "name": "F280049_Lib_Templete",
+                "resourceId": "/F280049_Lib_Templete"
+            },
+            "debuggerSettings": {
+                "targetConfigs/TMS320F280049C.ccxml": {
+                    "Texas Instruments XDS110 USB Debug Probe/C28xx_CPU1": {
+                        "data": "<?xml version=\"1.0\" encoding=\"UTF-8\" standalone=\"no\" ?>\n<PropertyValues/>\n"
+                    }
+                }
+            }
+        },
+        {
+            "name": "Test-FOC",
+            "type": "ccs-debug",
+            "request": "launch",
+            "projectInfo": {
+                "name": "Test-FOC",
+                "resourceId": "/Test-FOC/empty_sysconfig_main.c"
+            }
+        },
+        {
+            "name": "Test-FOC (1)",
+            "type": "ccs-debug",
+            "request": "launch",
+            "projectInfo": {
+                "name": "Test-FOC",
+                "resourceId": "/Test-FOC/c2000.syscfg"
+            }
+        },
+        {
+            "name": "Test-FOC (2)",
+            "type": "ccs-debug",
+            "request": "launch",
+            "projectInfo": {
+                "name": "Test-FOC",
+                "resourceId": "/Test-FOC/Hardware/AS5600.h"
+            }
+        },
+        {
+            "name": "empty_sysconfig_64pm (1)",
+            "type": "ccs-debug",
+            "request": "launch",
+            "projectInfo": {
+                "name": "empty_sysconfig_64pm",
+                "resourceId": "/empty_sysconfig_64pm/Hardware/AS5600.h"
+            }
+        },
+        {
+            "name": "empty_sysconfig_64pm (2)",
+            "type": "ccs-debug",
+            "request": "launch",
+            "projectInfo": {
+                "name": "empty_sysconfig_64pm",
+                "resourceId": "/empty_sysconfig_64pm/Software/FOC.h"
+            }
+        },
+        {
+            "name": "empty_sysconfig_64pm (3)",
+            "type": "ccs-debug",
+            "request": "launch",
+            "projectInfo": {
+                "name": "empty_sysconfig_64pm",
+                "resourceId": "/empty_sysconfig_64pm/Software/FOC.c"
+            }
+        },
+        {
+            "name": "empty_sysconfig_64pm (4)",
+            "type": "ccs-debug",
+            "request": "launch",
+            "projectInfo": {
+                "name": "empty_sysconfig_64pm",
+                "resourceId": "/empty_sysconfig_64pm/c2000.syscfg"
+            }
+        },
+        {
+            "name": "empty_sysconfig_64pm (5)",
+            "type": "ccs-debug",
+            "request": "launch",
+            "projectInfo": {
+                "name": "empty_sysconfig_64pm",
+                "resourceId": "/empty_sysconfig_64pm/Software"
+            }
+        },
+        {
+            "name": "Test-FOC (3)",
+            "type": "ccs-debug",
+            "request": "launch",
+            "projectInfo": {
+                "name": "Test-FOC",
+                "resourceId": "/Test-FOC"
+            },
+            "debuggerSettings": {
+                "targetConfigs/TMS320F280049C.ccxml": {
+                    "Texas Instruments XDS110 USB Debug Probe/C28xx_CPU1": {
+                        "data": "<?xml version=\"1.0\" encoding=\"UTF-8\" standalone=\"no\" ?>\n<PropertyValues/>\n"
+                    }
+                }
+            }
+        },
+        {
+            "name": "Test-FOC (4)",
+            "type": "ccs-debug",
+            "request": "launch",
+            "projectInfo": {
+                "name": "Test-FOC",
+                "resourceId": "/Test-FOC/Hardware/Build_in-Led.c"
+            }
+        },
+        {
+            "name": "Test-FOC (5)",
+            "type": "ccs-debug",
+            "request": "launch",
+            "projectInfo": {
+                "name": "Test-FOC",
+                "resourceId": "/Test-FOC/CPU1_RAM"
+            }
+        },
+        {
+            "name": "Test-FOC (6)",
+            "type": "ccs-debug",
+            "request": "launch",
+            "projectInfo": {
+                "name": "Test-FOC",
+                "resourceId": "/Test-FOC/Software/test.c"
+            }
+        }
+    ]
+}

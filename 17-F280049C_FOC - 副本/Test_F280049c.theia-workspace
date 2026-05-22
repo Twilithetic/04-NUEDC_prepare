@@ -1,0 +1,22 @@
+{
+  "folders": [
+    {
+      "path": ""
+    }
+  ],
+  "settings": {},
+  "launch": {
+    "version": "0.2.0",
+    "configurations": [
+      {
+        "name": "empty_driverlib_project",
+        "type": "ccs-debug",
+        "request": "launch",
+        "projectInfo": {
+          "name": "empty_driverlib_project",
+          "resourceId": "/empty_driverlib_project"
+        }
+      }
+    ]
+  }
+}
